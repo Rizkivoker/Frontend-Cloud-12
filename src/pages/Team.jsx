@@ -11,12 +11,12 @@ const members = [
   },
   {
     name: 'Muhammad Rizki Anshari',
-    nim: 'NIM perlu dilengkapi',
+    nim: '103012580057',
     role: 'Mengerjakan Nomor 1 dan 2',
   },
   {
     name: 'Adrian Maulana',
-    nim: 'NIM perlu dilengkapi',
+    nim: '103012580060',
     role: 'Mengerjakan Nomor 1 dan 2',
   },
 ];
